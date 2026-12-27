@@ -1,0 +1,14 @@
+{
+  "name": "saqbol",
+  "version": "1.0.0",
+  "description": "Checks suspicious messages for signs of fraud, in Kazakh, Russian and English, entirely in the browser.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "evaluate": "node scripts/evaluate.js"
+  }
+}

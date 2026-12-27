@@ -1,0 +1,46 @@
+// Оқу мысалдары: ойында және ережелерді баптағанда қолданылады.
+// Барлық мәтінді автор ойдан құрастырған, нақты адамдардың хат-хабары емес.
+// reason: шынайы хабарламаның неге қалыпты екенін түсіндіретін кілт (src/i18n.js).
+export const MESSAGES = [
+  // --- Алаяқтық ---
+  { lang: 'kk', scam: true, text: 'Сәлеметсіз бе! Мен банк қызметкерімін. Картаңыз бұғатталды, ашу үшін SMS арқылы келген кодты айтыңыз.' },
+  { lang: 'kk', scam: true, text: 'Құттықтаймыз! Сіз 500 000 теңге ұтып алдыңыз. Сыйлықты алу үшін сілтемеге өтіңіз: kaspi-syilyq.top' },
+  { lang: 'kk', scam: true, text: 'Апа, бұл менмін, жаңа нөмірім. Шұғыл 80 000 теңге аударып жіберіңізші, кейін түсіндірем.' },
+  { lang: 'kk', scam: true, text: 'Сіздің атыңызға 2 000 000 теңге несие рәсімделді. Тоқтату үшін ақшаны қауіпсіз шотқа аударыңыз.' },
+  { lang: 'kk', scam: true, text: 'Үйден шықпай күніне 40 000 теңге табыңыз! Лайк басып ақша аласыз. Жазыңыз: t.me/onay_tabys' },
+  { lang: 'kk', scam: true, text: 'Сізге біржолғы төлем тағайындалды. Алу үшін карта нөмірін енгізіңіз: egov-tolem.site' },
+  { lang: 'kk', scam: true, text: 'Полиция тергеушісі мазалап тұр. Бұл туралы ешкімге айтпаңыз, 20 минут ішінде хабарласыңыз, әйтпесе шотыңыз тоқтатылады.' },
+  { lang: 'kk', scam: true, text: 'Сәлемдемеңіз кеденде тұр. Жеткізу ақысын төлеңіз: bit.ly/3xPosylka' },
+  { lang: 'ru', scam: true, text: 'Служба безопасности банка. С вашей карты пытаются списать деньги. Срочно сообщите код из СМС для отмены операции.' },
+  { lang: 'ru', scam: true, text: 'Мама, это я, мой новый номер. Попал в аварию, срочно переведи 150 000 тенге, потом объясню. Никому не говори.' },
+  { lang: 'ru', scam: true, text: 'Ваш аккаунт Kаspi заблокирован. Для восстановления перейдите по ссылке kaspl.kz.info-help.online' },
+  { lang: 'ru', scam: true, text: 'Вам положена социальная выплата 120 000 тг. Получите до конца дня: egov-viplata.xyz' },
+  { lang: 'ru', scam: true, text: 'Инвестируйте от 50 000 тенге. Гарантированная прибыль 30% в неделю, менеджер всё сделает за вас.' },
+  { lang: 'ru', scam: true, text: 'Для защиты средств установите приложение AnyDesk и сообщите номер сотруднику банка.' },
+  { lang: 'ru', scam: true, text: 'Привет! Посмотри, тут ты на фото 😱 photo_2026.apk' },
+  { lang: 'ru', scam: true, text: 'Квартира свободна, но много желающих. Чтобы забронировать, внесите предоплату 60 000 тг на карту, показ завтра.' },
+  { lang: 'ru', scam: true, text: 'Следователь КНБ. На ваше имя оформляют кредит, переведите сбережения на безопасный счёт. Это тайна следствия.' },
+  { lang: 'en', scam: true, text: 'Congratulations, you have won an iPhone! Pay a small delivery fee within 2 hours: prize-claim.click' },
+  { lang: 'en', scam: true, text: 'Your WhatsApp account will be suspended today. Send the 6-digit code we texted you to keep access.' },
+  { lang: 'en', scam: true, text: 'Join our crypto trading group. Guaranteed profit, double your money in 7 days!' },
+
+  // --- Шынайы ---
+  { lang: 'kk', scam: false, reason: 'protects', text: 'Кіру коды: 4821. Кодты ешкімге айтпаңыз, банк қызметкерлеріне де.' },
+  { lang: 'kk', scam: false, reason: 'informs', text: 'Тапсырысыңыз №3907 пунктке келді. Жұмыс уақыты 10:00–20:00. Алуға жеке куәлік алып келіңіз.' },
+  { lang: 'kk', scam: false, reason: 'chat', text: 'Балам, сабақтан кейін дүкенге кіріп, нан мен сүт ала салшы.' },
+  { lang: 'kk', scam: false, reason: 'informs', text: 'Ертең сағат 18:00-де ата-аналар жиналысы болады. 214-кабинет.' },
+  { lang: 'kk', scam: false, reason: 'official', text: 'Өтініміңіз қабылданды. Мәртебесін egov.kz сайтындағы жеке кабинеттен қарай аласыз.' },
+  { lang: 'kk', scam: false, reason: 'informs', text: 'Жалақы түсті: 285 000 ₸. Қолжетімді сома: 312 400 ₸.' },
+  { lang: 'kk', scam: false, reason: 'chat', text: 'Кешкі асқа келесің бе? Апам бауырсақ пісіріп жатыр, тезірек кел.' },
+  { lang: 'ru', scam: false, reason: 'protects', text: 'Код подтверждения: 7730. Никому не сообщайте код, даже сотрудникам банка.' },
+  { lang: 'ru', scam: false, reason: 'informs', text: 'Покупка 4 350 ₸, магазин у дома. Доступно: 61 200 ₸.' },
+  { lang: 'ru', scam: false, reason: 'informs', text: 'Напоминаем: вы записаны к стоматологу завтра в 11:30. Если не сможете прийти, позвоните нам.' },
+  { lang: 'ru', scam: false, reason: 'chat', text: 'Скинь фотки с дня рождения, когда будет время)' },
+  { lang: 'ru', scam: false, reason: 'chat', text: 'Скажи код домофона, я уже у подъезда' },
+  { lang: 'ru', scam: false, reason: 'official', text: 'Ваше объявление опубликовано. Посмотреть его можно на olx.kz в разделе «Мои объявления».' },
+  { lang: 'ru', scam: false, reason: 'informs', text: 'Завтра с 9:00 до 13:00 в вашем доме не будет горячей воды: плановый ремонт.' },
+  { lang: 'ru', scam: false, reason: 'chat', text: 'Доехали нормально, все хорошо. Позвоню вечером, как заселимся.' },
+  { lang: 'en', scam: false, reason: 'protects', text: 'Your login code is 5512. Never share this code with anyone.' },
+  { lang: 'en', scam: false, reason: 'informs', text: 'Your flight to Astana departs at 07:45 from gate 12. Boarding starts at 07:05.' },
+  { lang: 'en', scam: false, reason: 'chat', text: 'Running ten minutes late, please order me a coffee!' },
+];

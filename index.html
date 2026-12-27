@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- connect-src 'none': браузердің өзі беттен дерек жіберуге тыйым салады. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>SaqBol: алаяқтық хабарламаны тексеру</title>
+  <meta name="description" content="Күмәнді SMS, WhatsApp хатын немесе сілтемені тексеріңіз. Мәтін құрылғыңыздан шықпайды.">
+  <meta name="theme-color" content="#d5e6f0">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-t="skip"></a>
+  <header class="top">
+    <a class="brand" href="#check">SaqBol</a>
+    <nav class="nav" data-aria="nav.label">
+      <a href="#check" data-t="nav.check"></a>
+      <a href="#train" data-t="nav.train"></a>
+      <a href="#help" data-t="nav.help"></a>
+    </nav>
+    <div class="langs" role="group" data-aria="langLabel">
+      <button type="button" data-lang="kk" lang="kk" aria-label="Қазақша">Қаз</button>
+      <button type="button" data-lang="ru" lang="ru" aria-label="Русский">Рус</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English">Eng</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot">
+    <p data-t="footer.privacy"></p>
+    <p data-t="footer.limits"></p>
+    <p><a href="https://github.com/ramazanabdimalik/saqbol" rel="noreferrer" data-t="footer.code"></a></p>
+  </footer>
+  <noscript>SaqBol жұмыс істеуі үшін JavaScript керек. / Для работы нужен JavaScript.</noscript>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
